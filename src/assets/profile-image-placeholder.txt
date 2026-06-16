@@ -1,0 +1,2 @@
+Place your profile image file here with the name profile.jpg or profile.png.
+Then I can update Hero.jsx to use that image.
